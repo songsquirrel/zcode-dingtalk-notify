@@ -1,0 +1,19 @@
+{
+  "name": "dingtalk-notify-market",
+  "plugins": [
+    {
+      "name": "dingtalk-notify",
+      "source": "./dingtalk-notify",
+      "version": "0.1.0",
+      "description": "DingTalk push notifications when ZCode waits for permission approval or ends a turn, with an optional one-tap remote-control link.",
+      "displayName": "DingTalk Notify",
+      "displayName_i18n": {
+        "zh-CN": "钉钉提醒"
+      },
+      "description_i18n": {
+        "zh-CN": "ZCode 等待权限确认或回合结束时,自动推送钉钉卡片提醒,可附一键远程控制链接。零依赖,使用 ZCode 自带 Python 运行。"
+      },
+      "category": "productivity"
+    }
+  ]
+}
